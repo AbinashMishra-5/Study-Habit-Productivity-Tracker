@@ -1,0 +1,139 @@
+.pomodoro-container {
+  min-height: calc(100vh - 80px);
+  padding: 3rem 1rem;
+  transition: background-color 0.5s ease;
+}
+
+.bg-pomodoro {
+  background: linear-gradient(135deg, #BA5E68 0%, #D46A73 100%);
+}
+
+.bg-short {
+  background: linear-gradient(135deg, #4C9195 0%, #5AA5A9 100%);
+}
+
+.bg-long {
+  background: linear-gradient(135deg, #457CA3 0%, #5690B5 100%);
+}
+
+.timer-card {
+  max-width: 480px;
+  margin: 0 auto 3rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+.mode-selector {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.mode-selector button {
+  background: transparent;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.mode-selector button.active {
+  background: rgba(0, 0, 0, 0.15);
+  opacity: 1;
+}
+
+.timer-display {
+  font-size: 7rem;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  margin: 2rem 0;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.start-btn, .reset-btn {
+  padding: 1rem 3rem;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.start-btn {
+  background: white;
+  color: var(--timer-bg);
+}
+
+.reset-btn {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.timer-info {
+  text-align: center;
+  color: white;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.timer-info p {
+  margin: 0.25rem 0;
+}
+
+.tasks-section {
+  max-width: 480px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.tasks-title {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.tasks-list {
+  min-height: 100px;
+}
+
+.empty-tasks {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 2rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .timer-display {
+    font-size: 5rem;
+  }
+  
+  .timer-card {
+    padding: 1.5rem;
+  }
+  
+  .start-btn, .reset-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}
